@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,Segoe UI,sans-serif;color:#1d2433;background:#f4f6fa}
+.banner{background:#7a2e0e;color:#fff;padding:8px 16px;font-size:13px;text-align:center}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:10px 16px;background:#fff;border-bottom:1px solid #dde2ec}
+h1{font-size:18px;margin:0 12px 0 0}nav button{margin:2px}main{max-width:1000px;margin:16px auto;padding:0 16px}
+button{font:inherit;padding:6px 12px;border:1px solid #b9c2d4;border-radius:6px;background:#fff;cursor:pointer}
+button.on,button.primary{background:#1f4fd8;border-color:#1f4fd8;color:#fff}
+input,select,textarea{font:inherit;padding:6px 8px;border:1px solid #b9c2d4;border-radius:6px;max-width:100%}
+.card{background:#fff;border:1px solid #dde2ec;border-radius:10px;padding:14px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:#fff;border:1px solid #dde2ec;border-radius:10px;padding:10px}.stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#5a6479}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{padding:7px 8px;border-bottom:1px solid #e6eaf2;text-align:left}
+th{font-size:12px;color:#5a6479}tr[data-act=open]{cursor:pointer}tr[data-act=open]:hover{background:#f0f4ff}.wrap{overflow-x:auto}
+label{display:block;margin:8px 0 2px;font-size:13px;color:#46506a}.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.badge{padding:2px 8px;border-radius:99px;font-size:12px;color:#fff}.active{background:#1f7a4d}.overdue{background:#c0392b}.paid_off{background:#5a6479}
+.err{background:#fde8e8;color:#8a1c1c;padding:8px 12px;border-radius:6px;margin-bottom:10px}.ok{background:#e3f6ea;color:#14532d;padding:8px 12px;border-radius:6px;margin-bottom:10px}
+dialog{border:1px solid #aab;border-radius:10px;max-width:520px;width:92%}textarea{width:100%;min-height:150px}.muted{color:#5a6479;font-size:13px}
+@media print{body>*:not(dialog){display:none!important}dialog{border:0;position:static;max-width:none}.noprint{display:none}}
